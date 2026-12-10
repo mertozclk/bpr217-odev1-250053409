@@ -41,7 +41,7 @@ public class Main {
         //Misafir hataliTelefon = new Misafir("Ali", "Veli", "055512345678");
         // Rezervasyon kapasiteAsimi = new Rezervasyon(misafir1, oda101, 2, 2);
         // Oda gecersizFiyat = new Oda(102, "Tek", 1, -500.0);
-         Oda gecersizOdaTipi = new Oda (102, "Tekistan", 1, 500.0);
+        // Oda gecersizOdaTipi = new Oda (102, "Tekistan", 1, 500.0);
 
 
         }
